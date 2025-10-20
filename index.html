@@ -1,0 +1,298 @@
+<html lang="en" >
+<head>
+  <meta charset="UTF-8">
+  <title>Món Quà Cho Em — Happy Vietnamese Women's Day</title>
+  <meta name="author" content="Sơn Lê">
+  <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="theme-color" content="#000000">
+<link rel="shortcut icon" type="image/png" href="https://img.icons8.com/emoji/96/sparkling-heart.png">
+<link rel="icon" type="image/png" href="https://img.icons8.com/emoji/96/sparkling-heart.png">
+<link rel="apple-touch-icon-precomposed" href="https://img.icons8.com/emoji/180/sparkling-heart.png">
+<meta name="msapplication-TileColor" content="#000000">
+<meta name="msapplication-TileImage" content="https://img.icons8.com/emoji/144/rose-emoji.png">
+<link href="https://fonts.googleapis.com/css?family=Russo+One" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;500;600;700&family=Pacifico&family=Great+Vibes&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/meyer-reset/2.0/reset.min.css">
+<link rel="stylesheet" href="./style.css">
+
+  <style>
+    /* Hiệu ứng chỉ dành cho màn hình chào (không ảnh hưởng phần còn lại) */
+    .start-screen {
+      background: radial-gradient(1200px 700px at 50% -10%, rgba(255,182,210,0.16), transparent 60%),
+                  radial-gradient(900px 520px at 85% 10%, rgba(255,193,7,0.10), transparent 60%),
+                  radial-gradient(1100px 680px at 10% 30%, rgba(13,110,253,0.08), transparent 60%),
+                  linear-gradient(180deg, #0b0b12 0%, #120d14 100%);
+      overflow: hidden;
+    }
+    .start-decor{position:absolute;inset:0;pointer-events:none;}
+    .start-decor:before{
+      content:"";position:absolute;inset:-10% -10% -20% -10%;
+      /* Ảnh nền có thể thay bằng ảnh kỷ niệm của hai bạn */
+      background-image:url('https://images.unsplash.com/photo-1516914943479-89db7d9bccc3?q=80&w=1920&auto=format&fit=crop');
+      background-size:cover;background-position:center;opacity:.08;filter:saturate(1.2) contrast(1.05);
+    }
+    .heart{position:absolute;width:18px;height:18px;background:radial-gradient(circle at 30% 30%, #fff 0 18%, transparent 19%), linear-gradient(135deg,#ff86b1,#ffd1e4);transform:rotate(45deg);border-radius:4px;box-shadow:0 8px 20px rgba(214,51,132,.25);opacity:.65;animation:float 10s linear infinite;}
+    .heart:before,.heart:after{content:"";position:absolute;width:18px;height:18px;background:linear-gradient(135deg,#ff86b1,#ffd1e4);border-radius:50%;}
+    .heart:before{left:-9px;}
+    .heart:after{top:-9px;}
+    @keyframes float{0%{transform:translateY(20px) rotate(45deg) scale(.9);}50%{opacity:.85;}100%{transform:translateY(-110vh) rotate(45deg) scale(1.1);opacity:0;}}
+
+    /* Lấp lánh chúc mừng */
+    .sparkles{position:absolute;inset:0;pointer-events:none;}
+    .sparkle{position:absolute;width:3px;height:3px;background:radial-gradient(circle,#fff,#ffd1e4 60%,transparent 61%);border-radius:50%;opacity:.8;animation:twinkle 2.6s infinite ease-in-out;box-shadow:0 0 10px #ffd1e4,0 0 20px rgba(255,214,234,.6);} 
+    @keyframes twinkle{0%,100%{transform:scale(.6);opacity:.5;}50%{transform:scale(1.2);opacity:1;}}
+
+    /* Hiệu ứng hoa rơi */
+    .petals{position:absolute;inset:0;pointer-events:none;overflow:hidden;}
+    .petal{position:absolute;width:12px;height:12px;background:linear-gradient(135deg,#ffb6d2,#ffd1e4);border-radius:50% 0;transform:rotate(45deg);opacity:.7;animation:fall 8s linear infinite;}
+    @keyframes fall{0%{transform:translateY(-20px) rotate(45deg) scale(.8);opacity:.7;}50%{opacity:.9;}100%{transform:translateY(100vh) rotate(45deg) scale(1.1);opacity:0;}}
+
+    /* Hiệu ứng sóng ánh sáng */
+    .waves{position:absolute;inset:0;pointer-events:none;overflow:hidden;}
+    .wave{position:absolute;width:200px;height:200px;border:2px solid rgba(255,182,210,.3);border-radius:50%;animation:ripple 4s infinite ease-out;}
+    @keyframes ripple{0%{transform:scale(0);opacity:1;}100%{transform:scale(2);opacity:0;}}
+
+    /* Hiệu ứng chữ nhấp nháy */
+    .start-title{animation:glow 3s ease-in-out infinite alternate;}
+    @keyframes glow{0%{text-shadow:0 6px 30px rgba(214,51,132,0.45),0 0 20px rgba(255,182,210,0.3);}100%{text-shadow:0 8px 40px rgba(214,51,132,0.6),0 0 30px rgba(255,182,210,0.5);}}
+
+    /* Hiệu ứng nút bắt đầu */
+    .start-button{animation:pulse 2s ease-in-out infinite;}
+    @keyframes pulse{0%,100%{box-shadow:0 10px 30px rgba(214, 51, 132, 0.35),0 0 0 0 rgba(255,182,210,0.4);}50%{box-shadow:0 15px 40px rgba(214, 51, 132, 0.5),0 0 0 10px rgba(255,182,210,0.1);}}
+
+
+    /* Hiệu ứng Kiss marks - dấu hôn */
+    .kiss-marks{position:absolute;inset:0;pointer-events:none;}
+    .kiss{position:absolute;width:20px;height:20px;background:radial-gradient(circle,#ff69b4 0%,#ffb6d2 70%,transparent 71%);border-radius:50%;opacity:.6;animation:kiss-appear 4s ease-in-out infinite;}
+    @keyframes kiss-appear{0%,90%{transform:scale(0);opacity:0;}95%{transform:scale(1.2);opacity:.8;}100%{transform:scale(1);opacity:.6;}}
+
+    /* Hiệu ứng Love bubbles - bong bóng tình yêu */
+    .love-bubbles{position:absolute;inset:0;pointer-events:none;overflow:hidden;}
+    .bubble{position:absolute;width:15px;height:15px;border:2px solid rgba(255,182,210,.6);border-radius:50%;background:rgba(255,182,210,.1);animation:bubble-float 8s linear infinite;}
+    @keyframes bubble-float{0%{transform:translateY(100vh) scale(.5);opacity:0;}10%{opacity:.7;}90%{opacity:.7;}100%{transform:translateY(-20px) scale(1.2);opacity:0;}}
+
+    /* Hiệu ứng Heart rain - mưa trái tim */
+    .heart-rain{position:absolute;inset:0;pointer-events:none;overflow:hidden;}
+    .heart-drop{position:absolute;font-size:18px;animation:heart-fall 6s linear infinite;opacity:.8;}
+    @keyframes heart-fall{0%{transform:translateY(-30px) rotate(0deg);opacity:0;}10%{opacity:.8;}90%{opacity:.8;}100%{transform:translateY(100vh) rotate(360deg);opacity:0;}}
+
+    /* Hiệu ứng Heart explosion - nổ trái tim */
+    .heart-explosion{position:absolute;inset:0;pointer-events:none;}
+    .heart-burst{position:absolute;font-size:24px;animation:heart-burst 3s ease-out infinite;}
+    @keyframes heart-burst{0%{transform:scale(0) rotate(0deg);opacity:1;}50%{transform:scale(1.5) rotate(180deg);opacity:.8;}100%{transform:scale(2) rotate(360deg);opacity:0;}}
+
+    /* Hiệu ứng Love letters - thư tình bay */
+    .love-letters{position:absolute;inset:0;pointer-events:none;overflow:hidden;}
+    .letter{position:absolute;width:25px;height:35px;background:linear-gradient(135deg,#fff,#f8f9fa);border:1px solid rgba(255,182,210,.3);border-radius:3px;transform:rotate(15deg);animation:letter-drift 12s linear infinite;box-shadow:0 2px 8px rgba(0,0,0,.1);}
+    .letter:before{content:"💕";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);font-size:12px;}
+    @keyframes letter-drift{0%{transform:translateY(100vh) translateX(-20px) rotate(15deg);opacity:0;}10%{opacity:.8;}90%{opacity:.8;}100%{transform:translateY(-50px) translateX(20px) rotate(15deg);opacity:0;}}
+
+    /* Hiệu ứng Romantic glow - ánh sáng lãng mạn */
+    .romantic-glow{position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at 30% 20%,rgba(255,182,210,.15) 0%,transparent 50%),radial-gradient(ellipse at 70% 80%,rgba(255,193,7,.1) 0%,transparent 50%);animation:glow-pulse 5s ease-in-out infinite;}
+    @keyframes glow-pulse{0%,100%{opacity:.3;}50%{opacity:.6;}}
+  </style>
+
+</head>
+<body>
+
+<!-- App -->
+<div class="container">
+	<!-- Màn hình khởi động -->
+	<div class="start-screen" id="startScreen">
+		<div class="start-content">
+			<h1 class="start-title">Gửi tặng Em yêu</h1>
+			<p class="start-sub">Một đêm pháo hoa và lời yêu dành riêng cho Em. ❤️</p>
+			<p class="start-sub" style="margin-top:6px;font-size:1.1rem;color:#ffd1e4">Chúc mừng Ngày Phụ Nữ Việt Nam 20/10!</p>
+			<button class="start-button" id="startButton">Bắt đầu món quà</button>
+		</div>
+		<!-- Hiệu ứng trái tim bay đặc biệt -->
+		<div class="start-decor" aria-hidden="true">
+			<span class="heart" style="left:8%; bottom:-30px; animation-duration:11s; animation-delay:-2s"></span>
+			<span class="heart" style="left:18%; bottom:-40px; animation-duration:13s; animation-delay:-6s"></span>
+			<span class="heart" style="left:28%; bottom:-50px; animation-duration:10s; animation-delay:-1s"></span>
+			<span class="heart" style="left:40%; bottom:-60px; animation-duration:12s; animation-delay:-5s"></span>
+			<span class="heart" style="left:52%; bottom:-55px; animation-duration:9s;  animation-delay:-3s"></span>
+			<span class="heart" style="left:64%; bottom:-45px; animation-duration:14s; animation-delay:-7s"></span>
+			<span class="heart" style="left:76%; bottom:-35px; animation-duration:10s; animation-delay:-4s"></span>
+			<span class="heart" style="left:88%; bottom:-25px; animation-duration:12s; animation-delay:-8s"></span>
+		</div>
+		<!-- Ánh sao lấp lánh -->
+		<div class="sparkles" aria-hidden="true">
+			<span class="sparkle" style="left:12%; top:18%; animation-delay:-.2s"></span>
+			<span class="sparkle" style="left:22%; top:36%; animation-delay:-1.1s"></span>
+			<span class="sparkle" style="left:34%; top:22%; animation-delay:-.6s"></span>
+			<span class="sparkle" style="left:46%; top:30%; animation-delay:-1.8s"></span>
+			<span class="sparkle" style="left:58%; top:16%; animation-delay:-.9s"></span>
+			<span class="sparkle" style="left:70%; top:40%; animation-delay:-1.4s"></span>
+			<span class="sparkle" style="left:82%; top:26%; animation-delay:-.3s"></span>
+			<span class="sparkle" style="left:8%; top:45%; animation-delay:-.8s"></span>
+			<span class="sparkle" style="left:38%; top:8%; animation-delay:-1.6s"></span>
+			<span class="sparkle" style="left:66%; top:48%; animation-delay:-.4s"></span>
+			<span class="sparkle" style="left:90%; top:12%; animation-delay:-1.2s"></span>
+			<span class="sparkle" style="left:15%; top:55%; animation-delay:-.7s"></span>
+			<span class="sparkle" style="left:78%; top:35%; animation-delay:-1.9s"></span>
+		</div>
+
+		<!-- Hoa rơi -->
+		<div class="petals" aria-hidden="true">
+			<span class="petal" style="left:5%; animation-duration:8s; animation-delay:-1s"></span>
+			<span class="petal" style="left:15%; animation-duration:10s; animation-delay:-3s"></span>
+			<span class="petal" style="left:25%; animation-duration:9s; animation-delay:-2s"></span>
+			<span class="petal" style="left:35%; animation-duration:7s; animation-delay:-4s"></span>
+			<span class="petal" style="left:45%; animation-duration:11s; animation-delay:-1.5s"></span>
+			<span class="petal" style="left:55%; animation-duration:8.5s; animation-delay:-2.5s"></span>
+			<span class="petal" style="left:65%; animation-duration:9.5s; animation-delay:-3.5s"></span>
+			<span class="petal" style="left:75%; animation-duration:7.5s; animation-delay:-.5s"></span>
+			<span class="petal" style="left:85%; animation-duration:10.5s; animation-delay:-4.5s"></span>
+			<span class="petal" style="left:95%; animation-duration:8.8s; animation-delay:-1.8s"></span>
+		</div>
+
+		<!-- Sóng ánh sáng -->
+		<div class="waves" aria-hidden="true">
+			<span class="wave" style="left:20%; top:30%; animation-delay:0s"></span>
+			<span class="wave" style="left:60%; top:20%; animation-delay:-1s"></span>
+			<span class="wave" style="left:80%; top:50%; animation-delay:-2s"></span>
+			<span class="wave" style="left:10%; top:60%; animation-delay:-3s"></span>
+			<span class="wave" style="left:40%; top:70%; animation-delay:-1.5s"></span>
+		</div>
+
+		<!-- Bướm tình yêu -->
+		<div class="love-butterflies" aria-hidden="true">
+			<span class="butterfly" style="top:20%; animation-delay:-2s"></span>
+			<span class="butterfly" style="top:40%; animation-delay:-4s"></span>
+			<span class="butterfly" style="top:60%; animation-delay:-1s"></span>
+			<span class="butterfly" style="top:30%; animation-delay:-5s"></span>
+			<span class="butterfly" style="top:50%; animation-delay:-3s"></span>
+		</div>
+
+		<!-- Dấu hôn -->
+		<div class="kiss-marks" aria-hidden="true">
+			<span class="kiss" style="left:15%; top:25%; animation-delay:-1s"></span>
+			<span class="kiss" style="left:75%; top:35%; animation-delay:-3s"></span>
+			<span class="kiss" style="left:35%; top:55%; animation-delay:-2s"></span>
+			<span class="kiss" style="left:85%; top:65%; animation-delay:-4s"></span>
+			<span class="kiss" style="left:55%; top:15%; animation-delay:-.5s"></span>
+		</div>
+
+		<!-- Bong bóng tình yêu -->
+		<div class="love-bubbles" aria-hidden="true">
+			<span class="bubble" style="left:10%; animation-duration:8s; animation-delay:-1s"></span>
+			<span class="bubble" style="left:25%; animation-duration:10s; animation-delay:-3s"></span>
+			<span class="bubble" style="left:40%; animation-duration:9s; animation-delay:-2s"></span>
+			<span class="bubble" style="left:55%; animation-duration:11s; animation-delay:-4s"></span>
+			<span class="bubble" style="left:70%; animation-duration:8.5s; animation-delay:-1.5s"></span>
+			<span class="bubble" style="left:85%; animation-duration:9.5s; animation-delay:-2.5s"></span>
+		</div>
+
+		<!-- Thư tình bay -->
+		<div class="love-letters" aria-hidden="true">
+			<span class="letter" style="left:20%; animation-delay:-2s"></span>
+			<span class="letter" style="left:50%; animation-delay:-6s"></span>
+			<span class="letter" style="left:80%; animation-delay:-4s"></span>
+		</div>
+
+		<!-- Mưa trái tim -->
+		<div class="heart-rain" aria-hidden="true">
+			<span class="heart-drop" style="left:10%; animation-delay:-1s">💖</span>
+			<span class="heart-drop" style="left:25%; animation-delay:-3s">💕</span>
+			<span class="heart-drop" style="left:40%; animation-delay:-2s">💗</span>
+			<span class="heart-drop" style="left:55%; animation-delay:-4s">💘</span>
+			<span class="heart-drop" style="left:70%; animation-delay:-1.5s">💖</span>
+			<span class="heart-drop" style="left:85%; animation-delay:-2.5s">💕</span>
+			<span class="heart-drop" style="left:15%; animation-delay:-5s">💗</span>
+			<span class="heart-drop" style="left:60%; animation-delay:-3.5s">💘</span>
+		</div>
+
+		<!-- Nổ trái tim -->
+		<div class="heart-explosion" aria-hidden="true">
+			<span class="heart-burst" style="left:20%; top:30%; animation-delay:-1s">💖</span>
+			<span class="heart-burst" style="left:60%; top:20%; animation-delay:-2s">💕</span>
+			<span class="heart-burst" style="left:80%; top:50%; animation-delay:-3s">💗</span>
+			<span class="heart-burst" style="left:10%; top:60%; animation-delay:-4s">💘</span>
+			<span class="heart-burst" style="left:40%; top:70%; animation-delay:-1.5s">💖</span>
+		</div>
+
+		<!-- Ánh sáng lãng mạn -->
+		<div class="romantic-glow" aria-hidden="true"></div>
+	</div>
+	
+	<div class="loading-init">
+		<div class="loading-init__header">Loading</div>
+		<div class="loading-init__status">Assembling Shells</div>
+	</div>
+	<div class="stage-container remove">
+		<div class="canvas-container">
+			<canvas id="trails-canvas"></canvas>
+			<canvas id="main-canvas"></canvas>
+		</div>
+		<div class="menu hide">
+			<div class="menu__inner-wrap">
+				<div class="menu__header">Settings</div>
+				<form>
+					<div class="form-option form-option--select">
+						<label class="shell-type-label">Shell Type</label>
+						<select class="shell-type"></select>
+					</div>
+					<div class="form-option form-option--select">
+						<label class="shell-size-label">Shell Size</label>
+						<select class="shell-size"></select>
+					</div>
+					<div class="form-option form-option--select">
+						<label class="quality-ui-label">Quality</label>
+						<select class="quality-ui"></select>
+					</div>
+					<div class="form-option form-option--select">
+						<label class="sky-lighting-label">Sky Lighting</label>
+						<select class="sky-lighting"></select>
+					</div>
+					<div class="form-option form-option--select">
+						<label class="scaleFactor-label">Scale</label>
+						<select class="scaleFactor"></select>
+					</div>
+					<div class="form-option form-option--checkbox">
+						<label class="auto-launch-label">Auto Fire</label>
+						<input class="auto-launch" type="checkbox" />
+					</div>
+					<div class="form-option form-option--checkbox form-option--finale-mode">
+						<label class="finale-mode-label">Finale Mode</label>
+						<input class="finale-mode" type="checkbox" />
+					</div>
+					<div class="form-option form-option--checkbox">
+						<label class="hide-controls-label">Hide Controls</label>
+						<input class="hide-controls" type="checkbox" />
+					</div>
+					<div class="form-option form-option--checkbox form-option--fullscreen">
+						<label class="fullscreen-label">Fullscreen</label>
+						<input class="fullscreen" type="checkbox" />
+					</div>
+					<div class="form-option form-option--checkbox">
+						<label class="long-exposure-label">Open Shutter</label>
+						<input class="long-exposure" type="checkbox" />
+					</div>
+				</form>
+			</div>
+		</div>
+	</div>
+	<div class="help-modal">
+		<div class="help-modal__overlay"></div>
+		<div class="help-modal__dialog">
+			<div class="help-modal__header"></div>
+			<div class="help-modal__body"></div>
+			<button type="button" class="help-modal__close-btn">Close</button>
+		</div>
+	</div>
+	
+	<!-- Lời chúc -->
+	<div class="wishes-container" id="wishesContainer">
+		<div class="wish-text" id="wishText"></div>
+	</div>
+</div>
+  <audio id="bgm" src="https://cdn.pixabay.com/download/audio/2022/10/20/audio_3e2b57ab9a.mp3?filename=romantic-love-124480.mp3" preload="auto" loop></audio>
+  <script src='https://s3-us-west-2.amazonaws.com/s.cdpn.io/329180/fscreen%401.0.1.js'></script>
+<script src='https://s3-us-west-2.amazonaws.com/s.cdpn.io/329180/Stage%400.1.4.js'></script>
+<script src='https://s3-us-west-2.amazonaws.com/s.cdpn.io/329180/MyMath.js'></script><script  src="./script.js"></script>
+
+</body>
+</html>
